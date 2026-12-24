@@ -1,7 +1,7 @@
 // EC225 Workspace - Service Worker
 // Caches the app for full offline use after first load
 
-const CACHE_NAME = 'ec225-workspace-v2';
+const CACHE_NAME = 'ec225-workspace-v3';
 const FILES_TO_CACHE = [
   './',
   './index.html'
